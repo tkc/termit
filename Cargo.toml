@@ -16,11 +16,11 @@ alacritty_terminal = "0.26"
 portable-pty = "0.9"
 libc = "0.2"
 winit = "0.30"
-wgpu = "30"
+wgpu = "31"
 glyphon = "0.12"
 serde = { version = "1", features = ["derive"] }
 toml = "1"
-rusqlite = { version = "0.41", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 uuid = { version = "1", features = ["v4"] }
 base64 = "0.23"
 dirs = "7"
